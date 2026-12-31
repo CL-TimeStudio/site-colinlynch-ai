@@ -10,7 +10,7 @@ Public website repository.
 
 ## Site role
 
-Public AI information site.
+Professional credentials front page (moved from colinlynch.world 2026-12-31) with the AI Quickstart guide behind it at `/quickstart.html`.
 
 ## Source branch
 

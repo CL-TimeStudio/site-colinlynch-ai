@@ -1,6 +1,10 @@
 title: Colin Lynch
-description: AI Quickstart page.
+description: Colin Lynch - AI and business transformation lead. Credentials in AI governance, process improvement and agile delivery.
 theme: minima
 markdown: kramdown
 url: "https://www.colinlynch.ai"
 baseurl: ""   # leave empty when using a custom domain
+
+header_pages:
+  - index.md
+  - quickstart.md
